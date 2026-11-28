@@ -36,6 +36,14 @@ public class Nodo {
     /** Hijo izquierdo; {@code null} si no existe. */
     Nodo hIzquierdo;
 
+    // Campos exclusivos del árbol Red-Black
+
+    /** Referencia al padre del nodo (usado por Red-Black). */
+    Nodo padre;
+
+    /** Color del nodo en Red-Black: {@code true} = rojo, {@code false} = negro. */
+    boolean rojo;
+
 
     // Constructores
     /**
